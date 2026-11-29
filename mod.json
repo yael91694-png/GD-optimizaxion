@@ -1,0 +1,41 @@
+{
+  "geode": "v6.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "gd.ultra-optimization",
+  "name": "GD Ultra Optimization",
+  "version": "v0.1.0",
+  "developer": "Community Project",
+  "description": "Android performance settings prototype for Geometry Dash 2.2091.",
+  "settings": {
+    "performance-title": {
+      "type": "title",
+      "name": "Performance"
+    },
+    "reduce-particles": {
+      "type": "bool",
+      "name": "Reduce particles",
+      "description": "Prototype toggle. Runtime optimization is not implemented yet.",
+      "default": true
+    },
+    "reduce-effects": {
+      "type": "bool",
+      "name": "Reduce visual effects",
+      "description": "Prototype toggle. Runtime optimization is not implemented yet.",
+      "default": true
+    },
+    "reduce-shake": {
+      "type": "bool",
+      "name": "Reduce screen shake",
+      "description": "Prototype toggle. Runtime optimization is not implemented yet.",
+      "default": false
+    },
+    "show-fps": {
+      "type": "bool",
+      "name": "Show FPS",
+      "description": "Prototype toggle. FPS display is not implemented yet.",
+      "default": false
+    }
+  }
+}
