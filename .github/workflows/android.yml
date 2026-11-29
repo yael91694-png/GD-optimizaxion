@@ -1,4 +1,4 @@
-name: Build Android Geode mod
+name: Build Geode Android Mod
 
 on:
   workflow_dispatch:
@@ -11,18 +11,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Build Geode mod
-        id: build
+      - name: Build Geode Mod
         uses: geode-sdk/build-geode-mod@main
-        with:
-          target: Android64
-
-      - name: Upload compiled mod
-        uses: actions/upload-artifact@v4
-        with:
-          name: GD-Ultra-Optimization-Android64
-          path: ${{ steps.build.outputs.build-output }}
-          if-no-files-found: error
