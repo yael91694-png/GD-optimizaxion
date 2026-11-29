@@ -1,12 +1,12 @@
 {
-    "geode": "5.0.0",
+    "geode": "6.0.0",
     "gd": {
-        "win": "2.2074",
-        "android": "2.2074"
+        "android": "2.2091"
     },
-    "id": "optimizacion.gd",
-    "name": "Optimizacion GD",
+    "id": "yael.gdultraoptimization",
+    "name": "GD Ultra Optimization",
     "version": "1.0.0",
     "developer": "Yael",
-    "description": "Mod de optimizacion para Geometry Dash."
+    "description": "Performance optimization for Geometry Dash Android."
 }
+
