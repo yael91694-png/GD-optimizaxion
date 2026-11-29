@@ -16,3 +16,12 @@ jobs:
 
       - name: Build Geode Mod
         uses: geode-sdk/build-geode-mod@main
+
+      - name: Upload Geode Mod
+        uses: actions/upload-artifact@v4
+        with:
+          name: GD-Ultra-Optimization-Android64
+          path: |
+            build/**/*.geode
+            **/*.geode
+          if-no-files-found: warn
