@@ -1,14 +1,31 @@
-#include <Geode/Geode.hpp>
+name: Build Android Geode mod
 
-using namespace geode::prelude;
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
 
-namespace Optimization {
-    void initialize();
-}
+jobs:
+  build:
+    runs-on: ubuntu-latest
 
-$on_mod(Loaded) {
-    log::info("GD Ultra Optimization cargado");
-    Optimization::initialize();
-}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build Geode mod
+        id: build
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          sdk: v6.1.0
+          target: Android64
+
+      - name: Upload mod
+        uses: actions/upload-artifact@v4
+        with:
+          name: GD-Ultra-Optimization-Android64
+          path: ${{ steps.build.outputs.build-output }}
+          if-no-files-found: error 
 
 
