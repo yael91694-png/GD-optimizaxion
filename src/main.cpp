@@ -5,14 +5,16 @@ using namespace geode::prelude;
 $on_mod(Loaded) {
     auto mod = Mod::get();
 
-    bool particles = mod->getSettingValue<bool>("reduce-particles");
-    bool effects = mod->getSettingValue<bool>("reduce-effects");
-    bool shake = mod->getSettingValue<bool>("reduce-shake");
-    bool fps = mod->getSettingValue<bool>("show-fps");
+    bool fps = mod->getSettingValue<bool>("fps-boost");
+    bool antiLag = mod->getSettingValue<bool>("anti-lag");
+    bool particles = mod->getSettingValue<bool>("less-particles");
+    bool effects = mod->getSettingValue<bool>("effects");
+    bool memory = mod->getSettingValue<bool>("memory");
 
     log::info("GD Ultra Optimization cargado");
-    log::info("Particles: {}", particles);
-    log::info("Effects: {}", effects);
-    log::info("Shake: {}", shake);
-    log::info("FPS: {}", fps);
+    log::info("FPS Boost: {}", fps);
+    log::info("Anti Lag: {}", antiLag);
+    log::info("Reducir particulas: {}", particles);
+    log::info("Optimizar efectos: {}", effects);
+    log::info("Optimizar memoria: {}", memory);
 }
