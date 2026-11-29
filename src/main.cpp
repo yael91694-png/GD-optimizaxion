@@ -2,6 +2,10 @@
 
 using namespace geode::prelude;
 
+namespace Optimization {
+    void initialize();
+}
+
 $on_mod(Loaded) {
     auto mod = Mod::get();
 
@@ -21,4 +25,6 @@ $on_mod(Loaded) {
 
     log::info("Optimizar memoria: {}",
         mod->getSettingValue<bool>("memory"));
+
+    Optimization::initialize();
 }
