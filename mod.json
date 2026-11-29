@@ -12,12 +12,12 @@
         "fps-boost": {
             "type": "bool",
             "default": true,
-            "name": "FPS Boost"
+            "name": "Mejora de FPS"
         },
         "anti-lag": {
             "type": "bool",
             "default": true,
-            "name": "Anti Lag"
+            "name": "Anti-lag"
         },
         "less-particles": {
             "type": "bool",
@@ -25,6 +25,16 @@
             "name": "Reducir particulas"
         },
         "effects": {
-            "type
+            "type": "bool",
+            "default": true,
+            "name": "Reducir efectos"
+        },
+        "memory": {
+            "type": "bool",
+            "default": true,
+            "name": "Optimizacion de memoria"
+        }
+    }
+}
 
 
