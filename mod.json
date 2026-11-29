@@ -8,5 +8,33 @@
     "version": "1.0.0",
     "developer": "Yael",
     "description": "Performance optimization for Geometry Dash Android."
+},
+"settings": {
+    "less-particles": {
+        "type": "bool",
+        "name": "Reducir partículas",
+        "description": "Reduce los efectos de partículas del juego.",
+        "default": false
+    },
+    "fps-boost": {
+        "type": "bool",
+        "name": "FPS Boost",
+        "default": true
+    },
+    "anti-lag": {
+        "type": "bool",
+        "name": "Anti Lag",
+        "default": true
+    },
+    "effects": {
+        "type": "bool",
+        "name": "Optimizar efectos",
+        "default": true
+    },
+    "memory": {
+        "type": "bool",
+        "name": "Optimizar memoria",
+        "default": true
+    }
 }
 
